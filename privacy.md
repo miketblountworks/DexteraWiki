@@ -2,7 +2,10 @@
 title: Privacy policy
 description: Privacy Policy for Dextera Launcher — how the app handles information on your device.
 permalink: /privacy/
+section: launcher
 ---
+
+**This policy is for Dextera Launcher only.** Dextera Search has its own policy: [Privacy policy for Dextera Search]({{ '/search/privacy/' | relative_url }}).
 
 **Effective date:** July 10, 2026  
 **Last updated:** October 7, 2026  
