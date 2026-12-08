@@ -488,6 +488,49 @@ a:hover {
   font-weight: 600;
 }
 
+.status-pill.alpha {
+  background: rgba(240, 194, 122, 0.14);
+  color: #f0c27a;
+}
+
+.status-pill.soon {
+  background: rgba(255, 255, 255, 0.06);
+  color: var(--text-muted);
+}
+
+.pill-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin: 0 0 0.85rem;
+}
+
+.app-choice {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1rem;
+  margin: 1.5rem 0;
+}
+
+.app-choice .card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.app-choice .card h2 {
+  margin: 0;
+  font-size: 1.35rem;
+  letter-spacing: -0.02em;
+}
+
+.app-choice .card-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+  margin-top: auto;
+}
+
 /* Footer */
 .site-footer {
   border-top: 1px solid var(--border);

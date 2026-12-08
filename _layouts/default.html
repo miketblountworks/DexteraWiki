@@ -29,15 +29,22 @@
         <span></span><span></span><span></span>
       </button>
 
+      {% assign section = page.section | default: "launcher" %}
       <nav class="site-nav" data-nav>
         <a href="{{ '/' | relative_url }}" {% if page.url == '/' %}class="active"{% endif %}>Home</a>
+        <a href="{{ '/launcher/' | relative_url }}" {% if section == "launcher" %}class="active"{% endif %}>Launcher</a>
+        <a href="{{ '/search/' | relative_url }}" {% if section == "search" %}class="active"{% endif %}>Search</a>
+        {% if section == "launcher" %}
         <a href="{{ '/getting-started/' | relative_url }}" {% if page.url contains '/getting-started' %}class="active"{% endif %}>Getting started</a>
         <a href="{{ '/features/' | relative_url }}" {% if page.url contains '/features' %}class="active"{% endif %}>Features</a>
         <a href="{{ '/gestures/' | relative_url }}" {% if page.url contains '/gestures' %}class="active"{% endif %}>Gestures</a>
-        <a href="{{ '/pages/' | relative_url }}" {% if page.url contains '/pages' %}class="active"{% endif %}>Pages</a>
+        <a href="{{ '/pages/' | relative_url }}" {% if page.url == '/pages/' or page.url contains '/pages/' %}class="active"{% endif %}>Pages</a>
         <a href="{{ '/settings/' | relative_url }}" {% if page.url contains '/settings' %}class="active"{% endif %}>Settings</a>
         <a href="{{ '/permissions/' | relative_url }}" {% if page.url contains '/permissions' %}class="active"{% endif %}>Permissions</a>
-        <a href="{{ '/privacy/' | relative_url }}" {% if page.url contains '/privacy' %}class="active"{% endif %}>Privacy</a>
+        <a href="{{ '/privacy/' | relative_url }}" {% if page.url == '/privacy/' %}class="active"{% endif %}>Privacy</a>
+        {% elsif section == "search" %}
+        <a href="{{ '/search/privacy/' | relative_url }}" {% if page.url contains '/search/privacy' %}class="active"{% endif %}>Privacy</a>
+        {% endif %}
         <a href="{{ '/data-deletion/' | relative_url }}" {% if page.url contains '/data-deletion' %}class="active"{% endif %}>Delete data</a>
         <a href="{{ '/contact/' | relative_url }}" {% if page.url contains '/contact' %}class="active"{% endif %}>Contact</a>
       </nav>
@@ -47,7 +54,7 @@
   <main id="main" class="container main">
     {% if page.hero %}
     <section class="hero">
-      <p class="eyebrow">Dextera Launcher</p>
+      <p class="eyebrow">{{ page.hero_eyebrow | default: "Dextera Launcher" }}</p>
       <h1>{{ page.hero_title | default: page.title }}</h1>
       {% if page.hero_subtitle %}<p class="lede">{{ page.hero_subtitle }}</p>{% endif %}
       {% if page.hero_ctas %}
@@ -84,7 +91,7 @@
     <div class="container footer-inner">
       <div>
         <strong>Dextera Wiki</strong>
-        <p class="muted">Documentation for Dextera Launcher by <strong>Dextera Labs LLC</strong> — a veteran-owned business in Montgomery, Texas. Proprietary software — not open source. Active development — features may change.</p>
+        <p class="muted">Documentation for Dextera Launcher and Dextera Search by <strong>Dextera Labs LLC</strong> — a veteran-owned business in Montgomery, Texas. Proprietary software — not open source. Active development — features may change.</p>
         <p class="muted">&copy; {{ 'now' | date: "%Y" }} Dextera Labs LLC. All rights reserved.</p>
       </div>
       <div class="footer-links">
@@ -98,8 +105,10 @@
                height="52"
                loading="lazy" />
         </a>
-        <a href="{{ '/permissions/' | relative_url }}">Permissions</a>
-        <a href="{{ '/privacy/' | relative_url }}">Privacy policy</a>
+        <a href="{{ '/launcher/' | relative_url }}">Launcher</a>
+        <a href="{{ '/search/' | relative_url }}">Search</a>
+        <a href="{{ '/privacy/' | relative_url }}">Launcher privacy</a>
+        <a href="{{ '/search/privacy/' | relative_url }}">Search privacy</a>
         <a href="{{ '/data-deletion/' | relative_url }}">Delete data</a>
         <a href="{{ '/contact/' | relative_url }}">Contact</a>
       </div>

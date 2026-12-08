@@ -1,15 +1,28 @@
 ---
 title: Request deletion of your data
-description: How to delete Dextera Launcher data — uninstall, clear storage, or email Dextera Labs. For Google Play data deletion requests.
+description: How to delete data for Dextera Launcher or Dextera Search — uninstall, clear storage, or email Dextera Labs.
 permalink: /data-deletion/
+section: company
 ---
 
-**App:** Dextera Launcher (`com.dexteralabs.home`)  
 **Developer:** Dextera Labs LLC (Play Store developer name: Dextera Labs)  
 **Mailing address:** 923 Youth Water Rd, Montgomery, TX 77316, United States  
-**Last updated:** October 7, 2026
+**Last updated:** December 8, 2026
 
-This page explains how to request deletion of data related to **Dextera Launcher**, published by **Dextera Labs LLC** on Google Play.
+Dextera Labs publishes two apps. Pick the one you want to remove data for:
+
+- [Dextera Launcher](#dextera-launcher) (`com.dexteralabs.home`)
+- [Dextera Search](#dextera-search) (`com.dexteralabs.search`)
+
+The company, the mailing address, and [privacy@dexteralabs.io](mailto:privacy@dexteralabs.io) are the same for both. What each app stores is not.
+
+---
+
+## Dextera Launcher
+
+**App:** Dextera Launcher (`com.dexteralabs.home`)
+
+This section explains how to request deletion of data related to **Dextera Launcher**, published by **Dextera Labs LLC** on Google Play.
 
 ---
 
@@ -121,10 +134,28 @@ Deleting the trial record means a later trial may not be offered on that account
 
 ---
 
+## Dextera Search
+
+**App:** Dextera Search (`com.dexteralabs.search`)
+
+Dextera Search keeps its file index and settings **on your device**. Dextera Labs does not run an account for it and does not keep a copy of your filenames or index. There is no Google Drive backup for this app.
+
+To remove that data, do **one** of the following:
+
+**Option A — Uninstall Dextera Search** from system settings. That removes the app's storage, including the index and the choice to show results in Dextera Launcher.
+
+**Option B — Clear storage and keep the app.** Open Android **Settings → Apps → Dextera Search → Storage → Clear storage** (wording varies by device).
+
+You can also turn off All files access for Dextera Search in Android settings. That stops new searches of shared storage. It does not, by itself, delete an index already stored in the app. Clear storage or uninstall to remove the index.
+
+Optional email: [privacy@dexteralabs.io](mailto:privacy@dexteralabs.io) with the subject `Dextera Search — data deletion request`. Say whether you uninstalled or cleared storage. Because the index never leaves the phone, we usually have nothing on our side to delete.
+
+---
+
 ## Related
 
-- [Privacy policy]({{ '/privacy/' | relative_url }})  
-- [Permissions]({{ '/permissions/' | relative_url }})  
-- [Contact]({{ '/contact/' | relative_url }})  
+- [Launcher privacy policy]({{ '/privacy/' | relative_url }})
+- [Search privacy policy]({{ '/search/privacy/' | relative_url }})
+- [Contact]({{ '/contact/' | relative_url }})
 
-*Legal entity: **Dextera Labs LLC** (Texas). Google Play developer name: **Dextera Labs**. App name: **Dextera Launcher**.*
+*Legal entity: **Dextera Labs LLC** (Texas). Google Play developer name: **Dextera Labs**. Apps: **Dextera Launcher** and **Dextera Search**.*
